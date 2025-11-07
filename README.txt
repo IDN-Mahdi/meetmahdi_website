@@ -1,0 +1,1 @@
+Replace 'assets/profile-placeholder.png' with your real 'ProfileMahdi.jpg' photo.
